@@ -1,0 +1,12 @@
+name: zoozy
+description: >-
+  Zoozy — a pure-Dart port of InnerTubeX (MetrolistGroup/innertubex), a client
+  for YouTube's InnerTube APIs: browse, search, player, stream extraction,
+  PO tokens, player cipher deobfuscation and SABR/UMP streaming.
+version: 1.0.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+# No external dependencies on purpose: the core library is pure Dart and
+# works on the VM, Flutter and web. HTTP is injected through ZoozyHttpClient
+# (see package:zoozy/io.dart for a dart:io implementation).
